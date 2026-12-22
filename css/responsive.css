@@ -1,0 +1,93 @@
+@media (max-width: 780px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 30px;
+  }
+
+  .stage {
+    grid-row: 1;
+    max-width: 340px;
+  }
+
+  .b1 {
+    left: -6px;
+  }
+
+  .b2 {
+    right: -6px;
+  }
+}
+
+@media (max-width: 700px) {
+  .sm {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .end {
+    padding: 48px 16px 36px;
+  }
+
+  .end .ccs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats > div:nth-child(3) {
+    border-left: 0;
+  }
+
+  .stats > div:nth-child(n + 3) {
+    border-top: 1px solid #ffffff40;
+  }
+
+  .job {
+    margin-left: 0;
+    padding: 22px;
+  }
+
+  .job::before,
+  .job::after {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  nav .logo {
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn,
+  .cv,
+  .app,
+  .row,
+  .row i,
+  .sm div,
+  .sm div::before,
+  .job,
+  .cc,
+  .store a,
+  .app .pts span {
+    transition: none;
+  }
+
+  .btn:hover,
+  .cv:hover,
+  .app:hover,
+  .row:hover,
+  .sm div:hover,
+  .job:hover,
+  .cc:hover {
+    transform: none;
+  }
+}
